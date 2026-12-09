@@ -7,7 +7,8 @@ Please report vulnerabilities privately through GitHub:
 Do not open a public issue for one.
 
 Say what you found, how to reproduce it (an SVG file that triggers it helps), and what an attacker
-gains. Once a fix is released the advisory is published, with credit if you want it.
+gains. You can expect an initial response within 48 hours and a resolution timeline within 7 days.
+Once a fix is released the advisory is published, with credit if you want it.
 
 ## Scope
 
