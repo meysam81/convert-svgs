@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.0.6](https://github.com/meysam81/convert-svgs/compare/v1.0.5...v1.0.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps-security:** update dependency sharp to ^0.35.0 [security] ([#10](https://github.com/meysam81/convert-svgs/issues/10)) ([7e9ff6e](https://github.com/meysam81/convert-svgs/commit/7e9ff6e76763c9e906da422b7fbc4b9851c37fc3))
+
+
+### Build & Dependencies
+
+* **deps:** update actions/checkout action to v7 ([#14](https://github.com/meysam81/convert-svgs/issues/14)) ([580b384](https://github.com/meysam81/convert-svgs/commit/580b38427d5c90febf979ea5bf2e9b3008b64b8e))
+
+
+### CI
+
+* pin actions to commit SHAs, renovate on the shared preset, release-please manifest config ([#9](https://github.com/meysam81/convert-svgs/issues/9)) ([c6cecc1](https://github.com/meysam81/convert-svgs/commit/c6cecc12bd87c07a4863a54b0a8e7effb4974dc9))
+
+
+### Documentation
+
+* rewrite the README top, fix the API example, update SECURITY.md ([#15](https://github.com/meysam81/convert-svgs/issues/15)) ([0809fa1](https://github.com/meysam81/convert-svgs/commit/0809fa123852e0d65dcbcb5b88a02316aa2a945c))
+
 ## [1.0.5](https://github.com/meysam81/convert-svgs/compare/v1.0.4...v1.0.5) (2025-12-12)
 
 
